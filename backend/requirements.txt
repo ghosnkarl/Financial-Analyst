@@ -1,0 +1,21 @@
+# FastAPI Backend
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pandas>=2.3.3
+python-dotenv>=1.0.0
+pydantic-settings>=2.0.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+nanoid==2.0.0
+
+# Machine Learning Dependencies (shared with ML module)
+langchain>=1.1.0
+langchain-community>=0.4.1
+langchain-core>=1.1.0
+langchain-openai>=1.1.0
+langgraph>=1.0.4
+matplotlib>=3.10.7
+numpy>=2.3.5
